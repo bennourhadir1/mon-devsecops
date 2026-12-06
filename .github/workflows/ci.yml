@@ -60,7 +60,8 @@ jobs:
           curl -f http://localhost:8080
           docker stop hello-test
           docker rm hello-test
-            # Trivy scan
+
+       # Trivy scan
       - name: Scan Docker image with Trivy
         uses: aquasecurity/trivy-action@v0.36.0
         with:
