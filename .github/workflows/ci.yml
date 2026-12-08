@@ -62,7 +62,7 @@ jobs:
           docker rm hello-test
 
      # Trivy scan
-     
+
       - name: Scan Docker image with Trivy
         uses: aquasecurity/trivy-action@v0.36.0
         with:
@@ -79,3 +79,7 @@ jobs:
         with:
           name: trivy-report
           path: trivy-report.json
+
+    # Push Docker image sur Docker Hub
+      - name: Push Docker image
+        run: docker push $DOCKER_IMAGE_NAME
