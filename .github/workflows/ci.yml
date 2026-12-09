@@ -81,6 +81,10 @@ jobs:
           path: trivy-report.json
 
     # Push Docker image sur Docker Hub
+    # Push Docker image sur Docker Hub
+    # Push Docker image sur Docker Hub
+    # Push Docker image sur Docker Hub
+    # Push Docker image sur Docker Hub
       - name: Push Docker image
         run: docker push $DOCKER_IMAGE_NAME
 
