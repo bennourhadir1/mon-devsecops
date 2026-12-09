@@ -85,6 +85,10 @@ jobs:
         run: docker push $DOCKER_IMAGE_NAME
 
     # SonarCloud scan
+        # SonarCloud scan
+    # SonarCloud scan
+    # SonarCloud scan
+
       - name: SonarCloud Scan
         uses: SonarSource/sonarcloud-github-action@master
         env:
